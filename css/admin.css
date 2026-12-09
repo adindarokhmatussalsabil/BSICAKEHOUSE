@@ -1,0 +1,300 @@
+
+/* Dashboard Admin */
+body.admin-page {
+    background-color: #f5f1ff;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    padding-top: 0;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #9370db;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    color: white;
+}
+
+.admin-brand {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.admin-sidebar a {
+    display: block;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+.admin-sidebar i {
+    margin-right: 10px;
+}
+
+/* Konten */
+.admin-main {
+    margin-left: 240px;
+    padding: 35px;
+}
+
+.admin-header h3 {
+    color: #7052b5;
+    font-weight: bold;
+}
+
+.admin-header p {
+    color: #777;
+}
+
+/* Card Statistik */
+.admin-card {
+    background: white;
+    border: 1px solid #e5dcf5;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(100,70,150,0.10);
+    margin-bottom: 20px;
+}
+
+.admin-card .card-body {
+    padding: 25px;
+}
+
+.admin-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.icon-orange {
+    background: #fff1df;
+    color: #df9639;
+}
+
+.icon-blue {
+    background: #e4f1ff;
+    color: #4d91d5;
+}
+
+.icon-green {
+    background: #e2f7e9;
+    color: #45a66a;
+}
+
+.icon-purple {
+    background: #eee8ff;
+    color: #9370db;
+}
+
+.admin-card small {
+    color: #888;
+}
+
+.admin-card h2,
+.admin-card h4 {
+    color: #493b70;
+    font-weight: bold;
+}
+
+/* Tabel */
+.admin-table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(100,70,150,0.10);
+    margin-top: 20px;
+}
+
+.admin-table-card h5 {
+    color: #7052b5;
+    font-weight: bold;
+}
+
+.admin-table-card .table {
+    margin-top: 20px;
+}
+
+.admin-table-card .table th {
+    color: #8069cc;
+    border-top: none;
+}
+
+.admin-table-card .table td {
+    vertical-align: middle;
+}
+
+/* Status Pesanan */
+.admin-status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-menunggu {
+    background: #fff1df;
+    color: #d68a29;
+}
+
+.status-diproses {
+    background: #e4f1ff;
+    color: #397fc1;
+}
+
+.status-selesai {
+    background: #e2f7e9;
+    color: #31945a;
+}
+
+/* Tombol */
+.btn-admin {
+    background: #9370db;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 16px;
+}
+
+.btn-admin:hover {
+    background: #7851b8;
+    color: white;
+    text-decoration: none;
+}
+
+/* Footer */
+.admin-footer {
+    color: #999;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+
+
+/* Halaman Kelola Pesanan */
+body.admin-order-page {
+    background: #f5f1ff;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+.admin-order-content {
+    padding: 40px 7%;
+}
+
+.admin-order-content h3 {
+    color: #7052b5;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 25px !important;
+}
+
+/* Card Pesanan */
+.admin-order-content .card {
+    background: white;
+    border: 1px solid #e5dcf5;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(100,70,150,0.10);
+    margin-bottom: 22px !important;
+    transition: 0.3s;
+}
+
+.admin-order-content .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(100,70,150,0.15);
+}
+
+.admin-order-content .card-body {
+    padding: 25px;
+    line-height: 1.9;
+}
+
+.admin-order-content .card-body b {
+    color: #7052b5;
+    font-size: 18px;
+}
+
+/* Informasi Pesanan */
+.admin-order-content .card-body {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Dropdown Status */
+.admin-order-content select.form-control {
+    border: 1px solid #d8c9f5;
+    border-radius: 8px;
+    color: #7052b5;
+    height: 40px;
+    min-width: 150px;
+}
+
+/* Tombol Simpan */
+.admin-order-content .btn-primary {
+    background: #9370db;
+    border-color: #9370db;
+    border-radius: 8px;
+    padding: 9px 20px;
+    font-weight: 500;
+}
+
+.admin-order-content .btn-primary:hover {
+    background: #7851b8;
+    border-color: #7851b8;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .admin-order-content {
+        padding: 25px 5%;
+    }
+
+    .admin-order-content .form-inline {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .admin-order-content .form-inline select,
+    .admin-order-content .form-inline button {
+        width: 100%;
+        margin-right: 0 !important;
+    }
+}
+
+
+
+/* Responsive */
+@media(max-width: 768px) {
+    .admin-sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+    }
+
+    .admin-brand {
+        margin-bottom: 15px;
+    }
+
+    .admin-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - BSI CAKEHOUSE</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar Start --> 
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo">BSI CAKEHOUSE</a>
+
+        <div class="navbar-nav">
+            <a href="index.php#home">Home</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="keranjang.php" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+             <a href="../logout.php" id="log-out"><i data-feather="log-out"></i></a>
+            <a href="#" id="menu"><i data-feather="menu"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="contact">
+        <h2>Kontak Kami</h2>
+        <p>Ada pertanyaan atau mau pesan kue custom?</p>
+        <p>Hubungi kami, kami senang membantu.</p>
+
+        <div class="row">
+            <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24877745.1610661!2d95.83416035479713!3d-2.2220935883781396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2c4c07d7496404b7%3A0xe37b4de71badf485!2sIndonesia!5e1!3m2!1sen!2sid!4v1796546697308!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+        <form action="">
+            <div class="input-group">
+                <i data-feather="user" class="icons"></i>
+                <input type="text" placeholder="nama">
+            </div>
+            <div class="input-group">
+                <i data-feather="phone" class="icons"></i>
+                <input type="text" placeholder="nomor telepon">
+            </div>
+            <div class="input-group">
+                <i data-feather="clock" class="icons"></i>
+                <input type="text" placeholder="Senin-Sabtu, 08.00 - 17.00">
+            </div>
+        </form>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace();
+    </script>
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>
