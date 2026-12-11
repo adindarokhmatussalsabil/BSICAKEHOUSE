@@ -64,29 +64,21 @@ if (!$katalog) {
             <tr>
               <td>Katalog</td>
               <td>
-               <input type="text"
-                               class="form-control"
-                               value="<?= htmlspecialchars($katalog['katalog']) ?>"
-                               readonly>
+               <input type="text" class="form-control"value="<?= htmlspecialchars($katalog['katalog']) ?>"readonly>
 
-                        <input type="hidden" name="tkatalog"
-                               value="<?= $katalog['id'] ?>">
+                        <input type="hidden" name="tkatalog" value="<?= $katalog['id'] ?>">
               </td>
             </tr>
             <tr>
                     <td>Harga</td>
                     <td>
-                        <input type="text" class="form-control"
-                               value="Rp <?= number_format($katalog['harga'], 0, ',', '.') ?>"
-                               readonly>
+                        <input type="text" class="form-control" value="Rp <?= number_format($katalog['harga'], 0, ',', '.') ?>" readonly>
                     </td>
                 </tr>
                 <tr>
                     <td>Jumlah</td>
                     <td>
-                        <input type="number" name="tjumlah"
-                               class="form-control"
-                               min="1" value="1" required>
+                        <input type="number" name="tjumlah" class="form-control" min="1" value="1" required>
                     </td>
                 </tr>
             <tr>

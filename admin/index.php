@@ -231,10 +231,6 @@ $terbaru = $db->sql("SELECT * FROM pesanan ORDER BY id DESC LIMIT 5");
         </div>
     </div>
 
-    <p class="text-center text-muted mt-4 small">
-        © 2026 BSI CAKEHOUSE. All Rights Reserved.
-    </p>
-
 </div>
 
 </body>
