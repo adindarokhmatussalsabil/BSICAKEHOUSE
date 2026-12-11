@@ -6,6 +6,7 @@ class Database
     private $username = "root";
     private $password = "";
     private $dbname = "cakehouse";
+    
 
     public function __construct()
     {

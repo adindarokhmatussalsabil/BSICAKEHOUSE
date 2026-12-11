@@ -75,7 +75,7 @@ if (isset($_POST['cdaftar'])) {
 
         <div class="card-header text-center">
             <h1 class="mb-0">
-                <b>BSI</b>CAKEHOUSE
+                <b>BSI</b>CakeHouse
             </h1>
 
             <p class="text-secondary mb-0 mt-2">

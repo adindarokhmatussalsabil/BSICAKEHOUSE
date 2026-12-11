@@ -22,14 +22,35 @@ if (!$katalog) {
 <html>
   <head>
     <title>Pesanan</title>
-    <link rel="stylesheet" href="../css/style.css" />
+
+     <!-- Father Icons  -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
     />
+    <link rel="stylesheet" href="../css/style.css" />
   </head>
   <body>
-    <div class="card" style="width: 400px">
+     <nav class="navbar">
+        <a href="#" class="navbar-logo">BSI CAKEHOUSE</a>
+
+        <div class="navbar-nav">
+            <a href="index.php#home">Home</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="keranjang.php" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="../logout.php" id="log-out"><i data-feather="log-out"></i></a>
+            <a href="#" id="menu"><i data-feather="menu"></i></a>
+        </div>
+
+</nav>
+    <div class="card">
       <div class="card-body">
         <h1>Pesanan</h1>
         <form method="post" action="/CAKE/pelanggan/pesanan.php">
@@ -88,7 +109,15 @@ if (!$katalog) {
       </div>
     </div>
 
+    <!-- Father Icons -->
+     <script>
+      feather.replace();
+    </script>
+
+
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
+
+

@@ -17,10 +17,31 @@ $data = $db->sql("SELECT * FROM pesanan WHERE id_user = '".$_SESSION['id_user'].
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pesanan Saya | BSI CAKEHOUSE</title>
-    <link rel="stylesheet" href="../css/style.css">
+
+     <!-- Father Icons  -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">BSI CAKEHOUSE</a>
+
+        <div class="navbar-nav">
+            <a href="index.php#home">Home</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="keranjang.php" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="../logout.php" id="log-out"><i data-feather="log-out"></i></a>
+            <a href="#" id="menu"><i data-feather="menu"></i></a>
+        </div>
+
+    </nav>
 <div class="container py-4">
     <h2 class="mb-3">Pesanan Saya</h2>
 
@@ -48,8 +69,14 @@ $data = $db->sql("SELECT * FROM pesanan WHERE id_user = '".$_SESSION['id_user'].
     </div>
     <?php } ?>
 
-    <a href="form.html" class="btn btn-simpan">+ Pesan Lagi</a>
+    <a href="form.php" class="btn btn-simpan">+ Pesan Lagi</a>
     <a href="index.php" class="btn btn-outline-secondary">Kembali</a>
 </div>
+
+<!-- Father Icons -->
+     <script>
+      feather.replace();
+    </script>
+
 </body>
 </html>

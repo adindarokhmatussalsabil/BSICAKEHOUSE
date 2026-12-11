@@ -159,15 +159,11 @@ body {
 
 /* About Section*/
 
-.about,
-.katalog,
-.contact {
+.about, .katalog, .contact {
   padding: 5rem 6% 1.4rem;
 }
 
-.about h2,
-.katalog h2,
-.contact h2 {
+.about h2, .katalog h2, .contact h2 {
   color: #9370db;
   text-align: center;
   font-size: 2rem;
@@ -206,12 +202,10 @@ body {
 }
 
 /* Katalog Section */
-.katalog h2,
-.contact h2 {
+.katalog h2, .contact h2 {
   margin-bottom: 1rem;
 }
-.katalog p,
-.contact p {
+.katalog p, .contact p {
   color: #000000;
   text-align: center;
   max-width: 30rem;
@@ -339,6 +333,10 @@ body {
 }
 
 /* Form */
+.container h2 {
+  color: #4b4848;
+}
+
 body {
   background-color: #f5f1ff;
   min-height: 100vh;
@@ -356,6 +354,7 @@ body {
 
 .card-body {
   padding: 30px;
+  color: #000000;
 }
 
 h1 {
@@ -363,6 +362,7 @@ h1 {
   text-align: center;
   margin-bottom: 25px;
 }
+
 
 .table {
   margin-top: 15px;
@@ -504,7 +504,7 @@ h1 {
   overflow: hidden;
 }
 
-/* Judul LaundryKu */
+/* Judul BSI CAKE HOUSE */
 .login-box .card-header h1 {
   color: #9370db;
   font-size: 32px;
