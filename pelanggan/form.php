@@ -53,7 +53,7 @@ if (!$katalog) {
     <div class="card">
       <div class="card-body">
         <h1>Pesanan</h1>
-        <form method="post" action="/CAKE/pelanggan/pesanan.php">
+        <form method="post" action="pesanan.php">
           <table class="table table-striped table-hover">
             <tr>
               <td>Nama</td>
