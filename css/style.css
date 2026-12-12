@@ -144,18 +144,6 @@ body {
   mix-blend-mode: difference;
 }
 
-.hero .content .cta {
-  font-family: "Lato", sans-serif;
-  font-weight: 400;
-  margin-top: 1rem;
-  display: inline-block;
-  padding: 1rem 3rem;
-  font-size: 1.4rem;
-  color: #f5f1ff;
-  background-color: var(--primary);
-  border-radius: 0.5rem;
-  box-shadow: 1px 2px 3px rgba(245, 241, 255, 1, 0.5);
-}
 
 /* About Section*/
 
