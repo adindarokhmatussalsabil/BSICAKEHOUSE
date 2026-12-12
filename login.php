@@ -19,7 +19,7 @@ if(isset($_POST['clogin'])){
       $_SESSION['pelanggan']=true;
       $_SESSION['id_user']=$d['id'];
       header("Location: pelanggan/index.php");
-      exit;
+      exit; 
     }
   } else {
     echo "<script>alert('Username atau password salah');</script>";

@@ -281,6 +281,7 @@ body.admin-order-page {
 
 
 
+
 /* Responsive */
 @media(max-width: 768px) {
     .admin-sidebar {
@@ -298,3 +299,125 @@ body.admin-order-page {
         padding: 20px;
     }
 }
+
+
+
+/* HALAMAN KELOLA KATALOG */
+
+body.admin-katalog-page {
+    background: #f5f1ff;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+.admin-katalog-content {
+    margin-left: 240px;
+    padding: 35px;
+}
+
+.admin-katalog-content h3 {
+    color: #7052b5;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Card Katalog */
+.katalog-card {
+    background: white;
+    border: 1px solid #e5dcf5;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(100,70,150,0.10);
+    margin-bottom: 25px;
+}
+
+.katalog-card h5 {
+    color: #7052b5;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Form Produk */
+.katalog-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.katalog-form .form-control {
+    border: 1px solid #d8c9f5;
+    border-radius: 8px;
+    height: 43px;
+    max-width: 230px;
+}
+
+.katalog-form .form-control:focus {
+    border-color: #9370db;
+    box-shadow: 0 0 0 0.15rem rgba(147,112,219,0.15);
+}
+
+/* Tombol Simpan */
+.katalog-form .btn-primary {
+    background: #9370db;
+    border-color: #9370db;
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+.katalog-form .btn-primary:hover {
+    background: #7851b8;
+    border-color: #7851b8;
+}
+
+/* Tombol Hapus */
+.katalog-form .btn-danger {
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+/* Tombol Tambah */
+.katalog-form .btn-success {
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+/* Tombol Kembali */
+.btn-katalog-back {
+    background: #eee8ff;
+    color: #7052b5;
+    border-radius: 8px;
+    padding: 9px 16px;
+    text-decoration: none;
+}
+
+.btn-katalog-back:hover {
+    background: #9370db;
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .admin-katalog-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .katalog-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .katalog-form .form-control {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .katalog-form button {
+        width: 100%;
+    }
+}
+

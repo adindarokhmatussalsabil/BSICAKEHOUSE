@@ -1,3 +1,4 @@
+
 <?php
 session_start();
 require_once '../config.php';
@@ -48,33 +49,45 @@ $data = $db->show("katalog");
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Layanan | BSI CAKEHOUSE</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/admin.css">
 </head>
-<body>
-<?php include 'navbar.php'; ?>
 
-<div class="container py-4">
-    <h3>Layanan & Harga</h3>
+<body class="admin-katalog-page">
+
+<div class="admin-katalog-content">
+
+<div class="mb-3">
+    <a href="index.php" class="btn-katalog-back">
+        Kembali ke Dashboard
+    </a>
+</div>
+
+<div class="katalog-card">
+    <h3> Layanan & Harga </h3>
 
     <?php if($pesan != ""){ ?>
         <div class="alert alert-danger"><?= $pesan ?></div>
     <?php } ?>
 
     <?php foreach($data as $d){ ?>
-    <form method="post" class="form-inline mb-2">
+    <form method="post" class="katalog-form">
         <input type="hidden" name="id" value="<?= $d['id'] ?>">
-        <input type="text" name="nama" class="form-control mr-2" value="<?= $d['katalog'] ?>" required>
-        <input type="number" name="harga" class="form-control mr-2" value="<?= $d['harga'] ?>" required>
-        <button name="cupdate" class="btn btn-primary mr-2">Simpan</button>
+        <input type="text" name="nama" class="form-control" value="<?= $d['katalog'] ?>" required>
+        <input type="number" name="harga" class="form-control" value="<?= $d['harga'] ?>" required>
+        <button name="cupdate" class="btn btn-primary">Simpan</button>
         <button name="chapus" class="btn btn-danger" onclick="return confirm('Hapus layanan ini?')">Hapus</button>
     </form>
     <?php } ?>
 
     <h5 class="mt-4">Tambah Layanan</h5>
-    <form method="post" class="form-inline">
-        <input type="text" name="nama" class="form-control mr-2" placeholder="Nama produk" required>
-        <input type="number" name="harga" class="form-control mr-2" placeholder="Harga" required>
+    <form method="post" class="katalog-form">
+        <input type="text" name="nama" class="form-control" placeholder="Nama produk" required>
+        <input type="number" name="harga" class="form-control" placeholder="Harga" required>
         <button name="ctambah" class="btn btn-success">Tambah</button>
     </form>
+</div>
+
 </div>
 </body>
 </html>

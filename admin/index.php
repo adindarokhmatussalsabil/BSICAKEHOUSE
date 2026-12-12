@@ -70,6 +70,10 @@ $terbaru = $db->sql("SELECT * FROM pesanan ORDER BY id DESC LIMIT 5");
         <i class="bi bi-bag-fill"></i> Data Pesanan
     </a>
 
+    <a href="katalog.php">
+    <i class="bi bi-box-seam-fill"></i> Katalog Produk
+</a>
+
     <a href="../logout.php">
         <i class="bi bi-box-arrow-left"></i> Logout
     </a>
