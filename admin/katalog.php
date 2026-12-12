@@ -47,7 +47,7 @@ $data = $db->show("katalog");
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Layanan | BSI CAKEHOUSE</title>
+    <title>Katalog | BSI CAKEHOUSE</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../css/admin.css">
@@ -64,7 +64,7 @@ $data = $db->show("katalog");
 </div>
 
 <div class="katalog-card">
-    <h3> Layanan & Harga </h3>
+    <h3> Katalog & Harga </h3>
 
     <?php if($pesan != ""){ ?>
         <div class="alert alert-danger"><?= $pesan ?></div>
@@ -80,7 +80,7 @@ $data = $db->show("katalog");
     </form>
     <?php } ?>
 
-    <h5 class="mt-4">Tambah Layanan</h5>
+    <h5 class="mt-4">Tambah Katalog</h5>
     <form method="post" class="katalog-form">
         <input type="text" name="nama" class="form-control" placeholder="Nama produk" required>
         <input type="number" name="harga" class="form-control" placeholder="Harga" required>
